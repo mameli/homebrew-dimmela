@@ -1,6 +1,6 @@
 cask "dimmela" do
-  version "0.4.1"
-  sha256 "ea360f6c195b07419aadc5b568433538b8febd39be53242a4507107412b4455f"
+  version "0.4.2"
+  sha256 "e694dc523b66590a16c0e70b8f3f76c65f2996d90991bbe7169a621e1cc1d14d"
 
   url "https://github.com/mameli/Dimmela/releases/download/v#{version}/Dimmela-#{version}.dmg"
   name "Dimmela"
